@@ -9,3 +9,6 @@
 ✅ Je hebt comments in de EJS bestanden waarmee een loop en/of andere code is uitgelegd
 
 ✅ Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Node is, wat Express is en wat EJS doet
+
+## roadmap dev lifecycle
+![MicrosoftTeams-image (30)](https://github.com/J3SS3HVA/connect-your-tribe-squad-page/assets/144009667/7c3c1257-f3cf-4e9d-bfc2-6be830f86f6a)
